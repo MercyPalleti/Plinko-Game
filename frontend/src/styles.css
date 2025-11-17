@@ -1,0 +1,26 @@
+body { font-family: Inter, system-ui, Arial; margin:0; background:#f1f3f5; color:#111; }
+.app { max-width:1200px; margin:20px auto; padding:10px; }
+.topbar { display:flex; justify-content:space-between; align-items:center; }
+.controls { width:320px; padding:12px; background:white; border-radius:8px; box-shadow:0 8px 24px rgba(0,0,0,0.06); }
+.game { display:flex; gap:16px; }
+.board-area { flex:1; display:flex; justify-content:center; align-items:center; }
+input { width:100%; padding:6px; margin-top:6px; margin-bottom:12px; border-radius:6px; border:1px solid #ddd; }
+button { padding:8px 12px; margin-right:8px; border-radius:6px; cursor:pointer; }
+code { background:#efefef; padding:4px 6px; border-radius:4px; font-family:monospace; }
+.plinko-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.mute-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: rgba(255, 255, 255, 0.9);
+  border: none;
+  border-radius: 8px;
+  padding: 4px 6px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
